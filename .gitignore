@@ -1,0 +1,5 @@
+vectors.npy
+vectors.key
+.vscode/
+__pycache__/
+.DS_Store
